@@ -1,0 +1,10 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- White background -->
+  <circle cx="14" cy="14" r="14" fill="white"/>
+  <!-- Teal border circle -->
+  <circle cx="14" cy="14" r="13" stroke="#0a6e8a" stroke-width="2.5" fill="#e8f4f8"/>
+  <!-- Main wave -->
+  <path d="M5 16 Q9.5 9 14 13.5 Q18.5 18 23 11.5" stroke="#0a6e8a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Accent wave -->
+  <path d="M9 20.5 Q13.5 15 18.5 18" stroke="#e07b54" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
